@@ -5,6 +5,7 @@ Due to Gertrude Stein’s avant-guard style writing, the heavy use of repetition
 
 ### Methods
 1. XML
+PLACEHOLDER
 2. XPath
 3. Python
 4. WordNet
